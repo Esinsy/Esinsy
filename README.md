@@ -1,35 +1,37 @@
-# Hi, I'm Esin Seçil Çomak 👋
+# Esin Seçil Çomak
 
-**Data Scientist** with ~10 years of experience turning data into decisions across **telecommunications, automotive and manufacturing**:
-churn prediction, predictive maintenance and production optimization with machine learning.
+**Data Scientist & Data Engineer · Industrial AI · Predictive Maintenance · MLOps**  
+📍 Istanbul / Konstanz · [LinkedIn](https://www.linkedin.com/in/esinscomak/)
 
-I'm now deepening my skills in **MLOps, LLMOps, data engineering and AI engineering**, and I learn in public:
-every topic ends with notes, practice and a project.
+I build machine learning systems that keep machines running and customers staying.
+For 9 years I've worked where data meets operations (sensor streams from factory floors, telecom assets, automotive CRM data)
+and turned it into models that teams actually deploy and trust.
 
-### 🔭 Currently working on
+### 🔧 What I work on
 
-- **[ai-engineering-roadmap](https://github.com/Esinsy/ai-engineering-roadmap)**: a 16-topic roadmap
-  (Linux & Git → Python → SQL → Statistics → ML → Time series → Docker → Data engineering → MLOps → AWS → DL/NLP → LLMs → LLMOps)
-- SQL and Python interview practice on StrataScratch
+- 🏭 **Predictive maintenance & anomaly detection:** sensor analytics, remaining-useful-life prediction (XGBoost, LSTM, physics-informed neural networks), real-time fault detection (Isolation Forest, VAE, GMM)
+- ⚙️ **Production ML & data pipelines:** Airflow ETL, CI/CD, drift monitoring, AWS (S3, Lambda, RDS, SageMaker)
+- 👥 **Customer analytics:** churn prediction, segmentation, A/B testing, recommender systems
+- 🧠 **NLP & LLMs:** transformer models, LLM-based feature extraction from maintenance logs
 
-### 💼 What I've built (industry)
+### ✨ Highlights
 
-- Churn prediction that improved customer retention
-- Real-time predictive maintenance that reduced unplanned downtime and maintenance costs
-- ML for production processes: fewer unexpected equipment failures, better maintenance scheduling
-
-### 🧰 Tech
-
-`Python` `SQL` `pandas` `NumPy` `scikit-learn` `TensorFlow` `Git` · learning: `Docker` `AWS` `MLflow` `LLMs`
-
-### 📈 Progress
-
-| Area | Status |
+| Impact | Where it came from |
 |---|---|
-| Stage 0: VS Code & tools | 🟡 5 / 14 lessons |
-| Python fundamentals | 🟡 started |
-| GitHub in depth | ⚪ planned |
+| **−40% unplanned downtime · −21% maintenance cost** | Predictive maintenance in an EU Horizon 2020 project with Fraunhofer and 12+ partners in 5 countries |
+| **+20% customer retention** | Award-winning churn prediction in automotive |
+| **−55% pipeline latency · 98.5% reliability** | Airflow ETL for an industrial AI platform built with HTW Berlin and German manufacturers |
+| **IEEE SIU 2025 paper** | Hybrid recommender systems: collaborative filtering + transformers for cold start and popularity bias |
 
-### 📫 Contact
+### 🌱 Right now
 
-[LinkedIn](https://www.linkedin.com/in/esinscomak/)
+Learning in public toward **MLOps, LLMOps and AI engineering**.  
+📌 **[ai-engineering-roadmap](https://github.com/Esinsy/ai-engineering-roadmap)**: 16 topics, from Linux and SQL to LLMOps; every topic ends with notes, interview practice and a project.
+
+### 🧰 Toolbox
+
+`Python` `SQL` `PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `LightGBM` `Airflow` `Docker` `Kubernetes` `AWS` `Git` `Linux`
+
+### 🤝 Community
+
+Volunteer organizer at **PyCon DE**, **EuroPython** and **PyCon Amsterdam** (2026) · 🗣️ Turkish · English · German (B2)
