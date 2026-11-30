@@ -1,4 +1,4 @@
-# Esin Seçil Çomak
+# Esin Secil Comak
 
 **Data Scientist & Data Engineer · Industrial AI · Predictive Maintenance · MLOps**  
 📍 Istanbul / Konstanz · [LinkedIn](https://www.linkedin.com/in/esinscomak/) · [ORCID](https://orcid.org/0009-0008-7007-6496)
