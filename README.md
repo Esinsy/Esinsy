@@ -1,7 +1,7 @@
 # Esin Seçil Çomak
 
 **Data Scientist & Data Engineer · Industrial AI · Predictive Maintenance · MLOps**  
-📍 Istanbul / Konstanz · [LinkedIn](https://www.linkedin.com/in/esinscomak/)
+📍 Istanbul / Konstanz · [LinkedIn](https://www.linkedin.com/in/esinscomak/) · [ORCID](https://orcid.org/0009-0008-7007-6496)
 
 I build machine learning systems that keep machines running and customers staying.
 For 9 years I've worked where data meets operations (sensor streams from factory floors, telecom assets, automotive CRM data)
@@ -21,7 +21,7 @@ and turned it into models that teams actually deploy and trust.
 | **−40% unplanned downtime · −21% maintenance cost** | Predictive maintenance in an EU Horizon 2020 project with Fraunhofer and 12+ partners in 5 countries |
 | **+20% customer retention** | Award-winning churn prediction in automotive |
 | **−55% pipeline latency · 98.5% reliability** | Airflow ETL for an industrial AI platform built with HTW Berlin and German manufacturers |
-| **IEEE SIU 2025 paper** | Hybrid recommender systems: collaborative filtering + transformers for cold start and popularity bias |
+| **IEEE SIU 2025 paper** | Hybrid recommender systems: collaborative filtering + transformers for cold start and popularity bias ([ORCID](https://orcid.org/0009-0008-7007-6496)) |
 
 ### 🌱 Right now
 
